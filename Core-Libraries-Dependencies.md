@@ -1,5 +1,3 @@
-# Core Libraries Dependencies
-
 ```mermaid
  graph BT;
  B[Domain.SharedKernel] --> A[Crosscuts];
