@@ -7,3 +7,4 @@
 # Documentation 
 
 * [Core libraries dependencies](https://github.com/onebeyond/onebeyond-studio-core/wiki/Core-Libraries-Dependencies)
+* [.NET10 migration breaking changes](https://github.com/onebeyond/onebeyond-studio-core/wiki/.NET-10-migration-breaking-changes)
